@@ -11,8 +11,8 @@ export default defineConfig({
         short_name: 'Overload',
         description: 'Progressive overload and cut tracker.',
         display: 'standalone',
-        background_color: '#0E131A',
-        theme_color: '#0E131A',
+        background_color: '#0A0F18',
+        theme_color: '#0A0F18',
         icons: [
           { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }

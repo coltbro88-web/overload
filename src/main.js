@@ -501,7 +501,7 @@ function renderFuel() {
     var eta = new Date(); eta.setDate(eta.getDate() + t.daysLeft);
     pace = "About " + t.daysLeft + " more days at this average (around " + eta.toLocaleDateString(undefined, { month: "short", day: "numeric" }) + ").";
   }
-  main.appendChild(h("section", { class: "card" }, [
+  main.appendChild(h("section", { class: "card hero" }, [
     h("div", { class: "klabel", text: "Cumulative deficit" }),
     h("div", { class: "big" }, [num(t.total), h("small", { text: "kcal" })]),
     h("div", { class: "track" }, [fill]),
